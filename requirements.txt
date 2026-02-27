@@ -1,0 +1,10 @@
+setuptools
+wheel
+liac-arff
+numpy
+scipy
+pandas
+scikit-learn
+requests
+scikit-multilearn-ng
+
